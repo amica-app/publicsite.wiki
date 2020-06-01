@@ -2,7 +2,7 @@ README First
 
 Github is broken down like this:
 
-- It has Projects[https://github.com/orgs/amica-app/projects] where we have a Sprint Board for each project. A sprint board contains the work that is done to develop the features for each part of the application.
+- It has Projects [https://github.com/orgs/amica-app/projects] where we have a Sprint Board for each project. A sprint board contains the work that is done to develop the features for each part of the application.
 - It has Repositories (or repo) that contain the software code. Each repo has a project.
 - It has wiki pages for documentation and research
 
