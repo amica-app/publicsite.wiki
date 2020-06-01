@@ -11,5 +11,5 @@ When you want to write something down or share information you do it in github. 
 Product Management is done by adding an EPIC to the Amica Roadmap. 
 Then each EPIC is organized into the area (i.e. Messaging or Profile) sprint board. Stories are added to the area Sprint board. So a story about search for messaging will go in Messaging Sprint Board as a Story. It can then be turned into a Github Issue when it is worked on by a developer.
 
-The name Amica is latin for Friend. Amica is not the name of the app, its just a code name or common name to refer to the application until a name is chosen in Marketing. The name doesn't really matter. The features matter. 
+The name Amica is latin for Friend. Amica is not the name of the app, its just a code name or common name to refer to the application until a name is chosen in Marketing.
 
